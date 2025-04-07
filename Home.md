@@ -2,7 +2,7 @@ Welcome to the py-libp2p wiki!
 
 ## 🧠 What is Py-libp2p?
 
-**Py-libp2p** is a Python implementation of [[libp2p](https://libp2p.io/)](https://libp2p.io), the modular peer-to-peer networking stack originally built for IPFS and now widely adopted across decentralized systems. Py-libp2p enables Python applications to communicate over secure, multiplexed, peer-to-peer connections — without relying on centralized intermediaries.
+**Py-libp2p** is a Python implementation of [[libp2p](https://libp2p.io/)], the modular peer-to-peer networking stack originally built for IPFS and now widely adopted across decentralized systems. Py-libp2p enables Python applications to communicate over secure, multiplexed, peer-to-peer connections — without relying on centralized intermediaries.
 
 This library brings the power of libp2p to Python, opening up peer-to-peer protocols, content addressing, and decentralized service discovery to Python developers.
 

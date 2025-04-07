@@ -2,7 +2,7 @@ Welcome to the py-libp2p wiki!
 
 ## 🧠 What is Py-libp2p?
 
-**Py-libp2p** is a Python implementation of [[libp2p](https://libp2p.io/)], the modular peer-to-peer networking stack originally built for IPFS and now widely adopted across decentralized systems. Py-libp2p enables Python applications to communicate over secure, multiplexed, peer-to-peer connections — without relying on centralized intermediaries.
+**Py-libp2p** is a Python implementation of [libp2p](https://libp2p.io/), the modular peer-to-peer networking stack originally built for IPFS and now widely adopted across decentralized systems. Py-libp2p enables Python applications to communicate over secure, multiplexed, peer-to-peer connections — without relying on centralized intermediaries.
 
 This library brings the power of libp2p to Python, opening up peer-to-peer protocols, content addressing, and decentralized service discovery to Python developers.
 
@@ -42,15 +42,14 @@ Contributions, feedback, and issue reports are welcome!
 pip install libp2p
 ```
 
-See the [[examples/](https://github.com/libp2p/py-libp2p/tree/master/examples)](https://github.com/libp2p/py-libp2p/tree/master/examples) directory for sample code to get up and running.
+See the [examples/](https://github.com/libp2p/py-libp2p/tree/master/examples) directory for sample code to get up and running.
 
 ---
 
 ## 📚 Resources
 
-- [[Official libp2p spec](https://github.com/libp2p/specs)](https://github.com/libp2p/specs)
-- [[Py-libp2p GitHub repo](https://github.com/libp2p/py-libp2p)](https://github.com/libp2p/py-libp2p)
-- [[Go-libp2p](https://github.com/libp2p/go-libp2p)](https://github.com/libp2p/go-libp2p)
-- [[libp2p.io](https://libp2p.io/)](https://libp2p.io)
+- [Official libp2p spec](https://github.com/libp2p/specs)
+- [Py-libp2p GitHub repo](https://github.com/libp2p/py-libp2p)
+- [libp2p.io](https://libp2p.io/)
 
 
